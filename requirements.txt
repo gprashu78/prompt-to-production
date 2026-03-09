@@ -1,0 +1,8 @@
+pandas
+openpyxl
+tkinter
+sqlite3
+pillow
+pytesseract
+easyocr
+reportlab
